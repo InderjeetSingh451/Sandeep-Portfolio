@@ -56,7 +56,7 @@ export default function Home() {
                 <div><dt>Works at</dt><dd>Home, shop, office and factory</dd></div>
                 <div><dt>Staff</dt><dd>Solo or Team as required</dd></div>
                 <div><dt>Material</dt><dd>Yours, or he brings it</dd></div>
-                <div><dt>Language</dt><dd>Hindi, and Punjabi</dd></div>
+                <div><dt>Language</dt><dd>Hindi and Punjabi</dd></div>
               </dl>
             </div>
           </div>
