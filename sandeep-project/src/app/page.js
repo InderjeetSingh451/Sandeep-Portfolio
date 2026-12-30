@@ -50,7 +50,7 @@ export default function Home() {
               <div className="face"><Photo name="portrait" small={480} large={864} width={864} height={1080} sizes="(max-width: 960px) 88vw, 460px" alt="Sandeep Kumar in a navy work uniform with a tool belt and multimeter" /></div>
             </div>
             <div>
-              <h2 data-title="">Over 5 years of electrical work</h2>
+              <h2 data-title="">Over 5 years of electrical work experience</h2>
               <p className="lead">Sandeep lives in Sirsa and handles almost every kind of electrical job, from one dead fan to the fitting of a whole house.</p>
               <dl className="facts" data-group="">
                 <div><dt>Works at</dt><dd>Home, shop, office and factory</dd></div>
