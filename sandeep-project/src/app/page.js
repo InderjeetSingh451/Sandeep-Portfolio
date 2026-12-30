@@ -53,10 +53,10 @@ export default function Home() {
               <h2 data-title="">Over 5 years of electrical work</h2>
               <p className="lead">Sandeep lives in Sirsa and handles almost every kind of electrical job, from one dead fan to the fitting of a whole house.</p>
               <dl className="facts" data-group="">
-                <div><dt>Works at</dt><dd>Homes, shops, offices and factories</dd></div>
-                <div><dt>Comes with</dt><dd>Just himself, or a team for bigger jobs</dd></div>
+                <div><dt>Works at</dt><dd>Home, shop, office and factory</dd></div>
+                <div><dt>Staff</dt><dd>Solo or Team as required</dd></div>
                 <div><dt>Material</dt><dd>Yours, or he brings it</dd></div>
-                <div><dt>Speaks</dt><dd>Hindi, and understands Punjabi</dd></div>
+                <div><dt>Language</dt><dd>Hindi, and Punjabi</dd></div>
               </dl>
             </div>
           </div>
